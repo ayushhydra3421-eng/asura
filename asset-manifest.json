@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/asura/static/css/main.04e219de.css",
+    "main.js": "/asura/static/js/main.43afb984.js",
+    "static/js/453.7e5e4bb5.chunk.js": "/asura/static/js/453.7e5e4bb5.chunk.js",
+    "index.html": "/asura/index.html",
+    "main.04e219de.css.map": "/asura/static/css/main.04e219de.css.map",
+    "main.43afb984.js.map": "/asura/static/js/main.43afb984.js.map",
+    "453.7e5e4bb5.chunk.js.map": "/asura/static/js/453.7e5e4bb5.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.04e219de.css",
+    "static/js/main.43afb984.js"
+  ]
+}
